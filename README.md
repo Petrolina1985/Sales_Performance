@@ -57,7 +57,7 @@ The dataset contains 444 sales transactions covering the period 2013–2015.
 
 |FIELD|DESCRIPTION|
 ------|-----------|
-Year|year in which the occured|
+Year | year in which the sale occurred|
 Month|Month in which the sale occurrd|
 Type|Product category|
 Salesperson|Employee responsible for the sale|
